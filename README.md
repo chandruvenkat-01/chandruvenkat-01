@@ -194,10 +194,10 @@ https://chandru-protfolio.netlify.app/
 https://github.com/chandruvenkat-01
 
 💼 LinkedIn:
-(Add Your LinkedIn URL)
+www.linkedin.com/in/chandruvenkatasamy
 
 📧 Email:
-(Add Your Email)
+chandruvenkatasamy2985@gmail.com
 
 ---
 
